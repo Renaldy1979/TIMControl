@@ -23,7 +23,7 @@
 
 **Precisa do dono:** depois do deploy, rodar a migração (passo 5 do `docs/09-deploy.md`).
 
-## Lote 3 — Colaboração e visual
+## Lote 3 — Colaboração e visual ✅ validado em 07/12/2026
 **Você testa:** comentar e mencionar alguém, montar um checklist, anexar um print e baixá-lo, ver o sininho de quem foi avisado, conferir os contadores do Início e instalar o TIMControl no celular. Roteiro: `docs/lotes/L3-roteiro.md`.
 - Comentários no card, com menção a pessoas (aviso para quem foi mencionado).
 - Checklist no card, com barra de progresso também no quadro.
